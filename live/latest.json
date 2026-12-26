@@ -1,8 +1,9 @@
 {
-  "version": 71,
-  "nativeHash": "6cf101223a3d",
-  "bundleUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-71/bundle.zip",
-  "apkUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-71/PrintHome-71.apk",
-  "notes": "Neu: Journal zeigt Instagram- und Pinterest-Beiträge 1:1 (automatisch aktualisiert, auch offline sichtbar)",
-  "date": "2026-10-21T19:30:00.000Z"
+  "version": 559,
+  "nativeHash": "934dcee767c5",
+  "bundleSha256": "724a28bf5bee53931894ff4b10c6711a4837b5c8244181cf80f3a8f4ceb00595",
+  "bundleUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-559/bundle.zip",
+  "apkUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-559/PrintHome.apk",
+  "notes": "Neue Farben, mehr Sicherheit und flüssigerer Ablauf",
+  "date": "2026-12-26T12:32:27.962Z"
 }
