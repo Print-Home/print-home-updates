@@ -1,9 +1,9 @@
 {
-  "version": 559,
+  "version": 573,
   "nativeHash": "934dcee767c5",
-  "bundleSha256": "724a28bf5bee53931894ff4b10c6711a4837b5c8244181cf80f3a8f4ceb00595",
-  "bundleUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-559/bundle.zip",
-  "apkUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-559/PrintHome.apk",
-  "notes": "Neue Farben, mehr Sicherheit und flüssigerer Ablauf",
-  "date": "2026-12-26T12:32:27.962Z"
+  "bundleSha256": "8f21d942e2e25c5e3b2ec8ee972646ba6695a3b42e0f763432cebb88e01f80fa",
+  "bundleUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-573/bundle.zip",
+  "apkUrl": "https://github.com/printhome26/print-home-updates/releases/download/build-573/PrintHome.apk",
+  "notes": "Neues Design, Merkliste mit Preisalarm, deine Interessen und B2B-Anfrage",
+  "date": "2027-01-02T07:23:23.000Z"
 }
